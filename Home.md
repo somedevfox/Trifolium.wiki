@@ -1,4 +1,4 @@
-# Welcome to the NeoRPGServer wiki!
+![header](https://capsule-render.vercel.app/api?type=wave&color=gradient&height=300&section=header&text=Welcome%20to%20NeoRPGServer%20Wiki!&fontSize=50)
 ###### Written by DGC
 
 ## Table of contents: 
