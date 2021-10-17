@@ -1,7 +1,7 @@
-## Welcome to the NeoRPGServer wiki!
+# Welcome to the NeoRPGServer wiki!
 ###### Written by DGC
 
-### Table of contents: 
+## Table of contents: 
 [1. Introduction](https://github.com/Delight-GameStudios/NeoRPGServer/wiki/Introduction)
    - [Installation](https://github.com/Delight-GameStudios/NeoRPGServer/wiki/Introduction#Install)
 
